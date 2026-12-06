@@ -22,7 +22,7 @@ hyperframe==6.1.0
 idna==3.20
 marshmallow==3.26.2
 mypy_extensions==1.1.0
-opentelemetry-api==1.45.1
+opentelemetry-api==1.45.2
 packaging==26.3
 protobuf==7.36.2
 protoc-gen-openapiv2==0.0.1
